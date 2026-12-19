@@ -1,0 +1,255 @@
+TEMPLATE - KEEP OUT OF PUBLIC REPOSITORIES
+
+Project #1: private submission report
+
+Complete the fields in your own words. Replace the prompts with real information. Blank actual-results fields are intentional; do not copy expected values without running the tests.
+
+Field | Your response
+
+Student name | [Complete]
+
+Repository URL | [Complete]
+
+Live app URL | [Complete]
+
+Tool and access route | [Complete]
+
+Browser / operating system | [Complete]
+
+Baseline commit or snapshot | [Complete]
+
+Final commit identifier | [Complete]
+
+Date of final tests | [Complete]
+
+
+
+1. Your project brief (100-150 words)
+
+Identify the audience, public identity choice, two lab descriptions, planner inputs/outputs, the important boundaries, and what the app does not do.
+
+[Write your own brief here. Expand the space as needed.]
+
+2. Scope and privacy check
+
+Public identity is: [alias / explicitly fictional persona / other permitted choice].
+No private records or credentials in the public repository: [confirm after checking].
+This project does not change earlier lab submissions: [confirm].
+
+
+
+PRIVATE REPORT
+
+AI assistance: evidence and evaluation
+
+Use relevant excerpts, not an unrelated complete conversation. Identify the tool/model only as displayed; write “not shown” rather than guess. For the fallback, name the supplied file and do not invent a live transcript.
+
+Field | Your evidence
+
+Route | [Copilot Agent / chat and manual edits / supplied-response fallback / approved alternative]
+
+Tool/date or supplied filename | [Complete]
+
+Task and relevant file | [Complete]
+
+Actual prompt, or unsent proposed prompt | [Paste; clearly label any unsent prompt]
+
+Relevant response/code excerpt | [Paste or attach; for fallback cite candidate_A.py, candidate_B.py, or UI suggestion]
+
+My decision | [Accepted / modified / rejected, with specific reason]
+
+My verification | [Inputs/actions and actual observations supporting that decision]
+
+
+
+A second decision when useful
+
+[Add another relevant exchange or decision if needed to explain your work. There is no arbitrary prompt-count requirement.]
+
+Access note
+
+[Describe an actual access issue and the route used, or write “No access issue.” Do not include passwords, tokens, or account billing screenshots containing personal details.]
+
+
+
+PRIVATE REPORT
+
+Baseline and meaningful improvement
+
+Question | Your response
+
+Working baseline | [Commit ID and attached ZIP, or paste the relevant before-change code]
+
+Visitor problem to improve | [Describe the specific usability/clarity/behavior problem]
+
+Before-change code or view | [Paste excerpt or identify evidence filename]
+
+Suggestion used | [AI exchange excerpt or supplied teaching suggestion filename]
+
+What I actually changed | [Identify file/function and exact behavior/content change]
+
+After-change code or view | [Paste excerpt or identify evidence filename]
+
+Retest | [Test IDs/actions, expected behavior, actual result]
+
+Final decision | [Why the change helped; what you rejected or limited]
+
+
+
+Do not invent a failure. If the original suggestion worked, explain how you verified it. A meaningful clarity improvement can satisfy this section; no extra service or advanced feature is needed.
+
+
+
+PRIVATE REPORT
+
+Numerical testing: record actual outputs
+
+Use the fixed inputs from the guide. In each row enter observed subtotal / discount / room fee / total / remaining, plus the written status. These fields are for observations, not predictions.
+
+Test | Actual amounts and status | Match? / repair and retest
+
+T1 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T2 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T3 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T4 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T5 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T6 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T7 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+T8 | [Observed amounts and status] | [Yes / discrepancy, change, retest]
+
+
+
+Your independent test
+
+Inputs: [attendance, package, room, budget]
+Hand calculation BEFORE running: [show the arithmetic]
+Expected status: [complete]
+Actual outputs and status: [record]
+Match, discrepancy, or retest: [explain]
+
+Automated helper status
+
+[Ran python -m unittest -v test_planner.py: attach real summary / Not run—browser-only fallback].
+A terminal run does not replace the app observations above.
+
+
+
+PRIVATE REPORT
+
+Behavior tests: U1-U8
+
+ID | Area | Actual action/observation and result
+
+U1 | All three pages | [Complete]
+
+U2 | Attendance range and whole numbers | [Complete]
+
+U3 | Budget range and endpoints | [Complete]
+
+U4 | Package/room changes | [Complete]
+
+U5 | Chart checkbox independence | [Complete]
+
+U6 | Two correct cost components | [Complete]
+
+U7 | Keyboard and narrow window | [Complete]
+
+U8 | Final visitor access/version match | [Complete]
+
+
+
+One actual repair or useful verification
+
+Symptom or uncertainty: [describe]
+Cause or proposed explanation: [describe]
+Change or check performed: [describe]
+Actual result and retest: [describe]
+Remaining limitation: [describe or state none found within the tests]
+
+A test can be incomplete or failing; record that truthfully. Do not call an expected result an observation or claim that a supplied test was run when it was not.
+
+
+
+PRIVATE REPORT - YOUR OWN WORDS
+
+Explain your implementation
+
+1. Trace T6 from input to output
+
+Using the exact T6 inputs, explain the dictionary lookup, attendance condition, returned values, remaining budget, and final status. Name your functions and variables.
+
+[Answer in 2-4 sentences, except the T6 trace may be longer.]
+
+2. Explain a data structure
+
+Where do you use a list/loop or dictionary? What would change if you edited one item or value? Refer to your source.
+
+[Answer in 2-4 sentences, except the T6 trace may be longer.]
+
+3. Explain the equality case
+
+Why does 50 attendees qualify? Why does a remaining balance of zero count as Within budget? Identify the comparisons.
+
+[Answer in 2-4 sentences, except the T6 trace may be longer.]
+
+4. Explain the interface
+
+Why can the quote update without a calculate button? Why should the total not be a third component in the cost chart?
+
+[Answer in 2-4 sentences, except the T6 trace may be longer.]
+
+5. Explain the publication path
+
+What is the difference among saving, committing, pushing, a preview URL, and a live app URL? What did you do to confirm version agreement?
+
+[Answer in 2-4 sentences, except the T6 trace may be longer.]
+
+
+
+PRIVATE REPORT
+
+Evidence, disclosure, and final check
+
+View | Attached filename or embedded location
+
+E1 Home | [Complete]
+
+E2 Coursework | [Complete]
+
+E3 T4 exact budget | [Complete]
+
+E4 T2 over budget | [Complete]
+
+E5 T6 table/chart | [Complete]
+
+E6 Before/after improvement | [Complete]
+
+
+
+Sources and assistance
+
+Supplied starter/navigation/test files used: [identify].
+AI tools and relevant uses: [identify or describe the declared supplied-response route].
+Other code/material references: [specific source or none].
+Parts I adapted or wrote and understand: [briefly identify].
+
+Final checks
+
+Source ZIP filename: [complete]
+Baseline evidence location: [complete]
+Final README updated: [yes/no]
+Private report and evidence excluded from public repository: [yes/no]
+All final tests describe the submitted version: [yes/no; explain any exception]
+Codespace stopped after backup: [yes/no/not used]
+Brightspace submission confirmed: [complete after submitting]
+
+Truthful completion statement
+
+I have identified the assistance route and recorded the tests I actually performed. I have not invented a transcript, result, or learning claim. Any remaining limitation is described here: [complete].
